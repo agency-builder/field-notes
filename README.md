@@ -1,3 +1,3 @@
-# contractor-sandbox
+# field-notes
 
-A test customer repository for Smart Contractor. Notes go in `notes/`, one `.txt` file each.
+Notes, one `.txt` file each in `notes/`. `check.sh` fails a note that is empty or still says TODO.
